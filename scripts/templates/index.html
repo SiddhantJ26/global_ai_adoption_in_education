@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Global AI Adoption in Education</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Global AI Adoption in Education</h1>
+    <p>A Comprehensive Global Performance Intelligence Report</p>
+    <nav>
+      <a href="#overview">Global Overview</a>
+      <a href="#usage">AI Usage Analysis</a>
+      <a href="#story">Story</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="overview">
+      <h2>Global Overview Dashboard</h2>
+      <iframe src="{{ viz.overview }}" title="Global Overview Dashboard" loading="lazy"></iframe>
+    </section>
+
+    <section id="usage">
+      <h2>AI Usage Analysis Dashboard</h2>
+      <iframe src="{{ viz.usage }}" title="AI Usage Analysis Dashboard" loading="lazy"></iframe>
+    </section>
+
+    <section id="story">
+      <h2>Story: Global AI Adoption in Education</h2>
+      <iframe src="{{ viz.story }}" title="AI Adoption Story" loading="lazy"></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built with Tableau Public and Flask · Data: Global AI in Education dataset (1,360 records, 10 countries, 2015–2026)</p>
+  </footer>
+</body>
+</html>
