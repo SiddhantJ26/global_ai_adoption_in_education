@@ -3,6 +3,7 @@
 An interactive Tableau analytics project, delivered through a Flask web page, that shows how AI is being adopted in education across 10 countries and 6 regions from 2015 to 2026.
 
 **Live app:** https://sushant2727.pythonanywhere.com
+
 **Demo video:** https://drive.google.com/file/d/1cPVyDXtF36XeVOVAoVOGR-bGp9lDJuBT/view?usp=sharing
 
 ## Project Overview
